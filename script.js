@@ -1,8 +1,6 @@
-// ============================================================
-// ========== ⚠️ АНТИЧИТ ==========
-// ============================================================
+// Не стоит запрещать любопытным открывать DevTools
 
-document.addEventListener('keydown', function(e) {
+/*document.addEventListener('keydown', function(e) {
     if (e.key === 'F12' || e.keyCode === 123) {
         e.preventDefault();
         return false;
@@ -19,7 +17,7 @@ document.addEventListener('keydown', function(e) {
         e.preventDefault();
         return false;
     }
-});
+});*/
 
 document.addEventListener('contextmenu', function(e) {
     e.preventDefault();
@@ -29,30 +27,6 @@ document.addEventListener('contextmenu', function(e) {
 console.log = function() {};
 console.warn = function() {};
 console.error = function() {};
-
-// ============================================================
-// ========== НАВИГАЦИЯ (3 ВКЛАДКИ) ==========
-// ============================================================
-
-document.addEventListener('DOMContentLoaded', function() {
-    const navButtons = document.querySelectorAll('.nav-btn');
-    navButtons.forEach(button => {
-        button.addEventListener('click', function() {
-            navButtons.forEach(btn => btn.classList.remove('active'));
-            this.classList.add('active');
-            const tabName = this.getAttribute('data-tab');
-            document.querySelectorAll('.tab-content').forEach(tab => {
-                tab.classList.remove('active');
-            });
-            const targetTab = document.getElementById('tab-' + tabName);
-            if (targetTab) targetTab.classList.add('active');
-        });
-    });
-});
-
-// ============================================================
-// ========== ИГРА С СОХРАНЕНИЕМ ==========
-// ============================================================
 
 const SAVE_KEY = 'clickerGameData';
 
@@ -167,11 +141,6 @@ document.getElementById('upgrade-btn').addEventListener('click', function() {
         
         const currentRank = getCurrentRank();
         const nextRank = getNextRank();
-        let msg = '✅ Улучшение!\n⚡ Сила: ' + gameState.clickPower + '\n⬆️ Улучшений: ' + gameState.upgrades;
-        if (nextRank && gameState.upgrades >= nextRank.minUpgrades) {
-            msg += '\n🎉 Новый ранг: ' + currentRank.name + '!';
-        }
-        alert(msg);
         
         updateDisplay();
         saveGame();
@@ -187,12 +156,12 @@ document.getElementById('reset-btn').addEventListener('click', function() {
         gameState.totalClicks = 0;
         localStorage.removeItem(SAVE_KEY);
         updateDisplay();
-        alert('🔄 Сброшено!');
+        alert('Сброшено!');
     }
 });
 
 updateDisplay();
 
 if (saved) {
-    console.log('💾 Загружено сохранение');
+    console.log('Загружено сохранение');
 }
