@@ -1,0 +1,291 @@
+/* ======================================== */
+/* ========== ПРОСТЕНЬКИЙ СТИЛЬ ========== */
+/* ======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f5f5;
+    font-family: Arial, sans-serif;
+    padding-top: 60px;
+    color: #222;
+}
+
+/* ===== МЕНЮ ===== */
+.navbar {
+    background: #222;
+    padding: 10px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 15px;
+    flex-wrap: wrap;
+}
+
+.nav-btn {
+    background: transparent;
+    color: #aaa;
+    font-size: 15px;
+    padding: 8px 18px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-family: inherit;
+}
+
+.nav-btn:hover {
+    color: #fff;
+    background: #333;
+}
+
+.nav-btn.active {
+    color: #fff;
+    background: #444;
+}
+
+/* ===== БЛОКИ ===== */
+.block {
+    background: #fff;
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 25px 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.tab-content {
+    display: none;
+}
+.tab-content.active {
+    display: block;
+}
+
+/* ===== ТЕКСТ ===== */
+h1 {
+    font-size: 36px;
+    font-weight: bold;
+    color: #222;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: normal;
+    color: #444;
+    margin: 15px 0;
+}
+
+p {
+    font-size: 17px;
+    color: #444;
+    margin: 8px 0;
+}
+
+/* ===== КАРТИНКА ===== */
+img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    display: block;
+    margin: 15px auto;
+}
+
+/* ===== ССЫЛКИ ===== */
+a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== ПОДПИСЬ ===== */
+.podpis {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #999;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+/* ===== ИГРА ===== */
+.game-container {
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.game-container p {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+#click-count {
+    font-size: 26px;
+    font-weight: bold;
+    color: #222;
+}
+
+#click-power {
+    color: #0066cc;
+}
+
+#upgrade-count {
+    color: #2e7d32;
+}
+
+/* ===== РАНГ ===== */
+.rank-container {
+    background: #222;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+#rank-display {
+    color: #ffd700;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.rank-progress {
+    background: #444;
+    height: 16px;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 8px 0;
+}
+
+.rank-progress-bar {
+    height: 100%;
+    background: #ffd700;
+    border-radius: 8px;
+    transition: width 0.3s;
+    width: 0%;
+}
+
+#rank-next {
+    color: #aaa !important;
+    font-size: 13px !important;
+}
+
+/* ===== КНОПКИ ===== */
+button {
+    font-family: inherit;
+    font-size: 18px;
+    padding: 12px 35px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+    margin: 6px 0;
+}
+
+#click-btn {
+    background: #222;
+    color: #fff;
+}
+
+#click-btn:hover {
+    background: #000;
+}
+
+#upgrade-btn {
+    background: #2e7d32;
+    color: #fff;
+}
+
+#upgrade-btn:hover:not(:disabled) {
+    background: #1b5e20;
+}
+
+#upgrade-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#reset-btn {
+    background: #888;
+    color: #fff;
+}
+
+#reset-btn:hover {
+    background: #666;
+}
+
+/* ===== О САЙТЕ ===== */
+.about-container {
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.about-divider {
+    height: 1px;
+    background: #ddd;
+    margin: 15px 0;
+}
+
+.about-socials {
+    margin: 10px 0;
+}
+
+.about-socials p {
+    margin: 4px 0;
+}
+
+/* ===== АДАПТАЦИЯ ===== */
+@media (max-width: 600px) {
+    body {
+        padding-top: 70px;
+    }
+    
+    .block {
+        padding: 18px;
+        margin: 12px;
+    }
+    
+    .nav-btn {
+        font-size: 13px;
+        padding: 6px 12px;
+    }
+    
+    .nav-container {
+        gap: 5px;
+    }
+    
+    h1 {
+        font-size: 28px;
+    }
+    
+    #click-btn {
+        font-size: 16px;
+        padding: 10px 28px;
+    }
+    
+    #upgrade-btn {
+        font-size: 15px;
+        padding: 8px 22px;
+    }
+    
+    #rank-display {
+        font-size: 20px;
+    }
+}

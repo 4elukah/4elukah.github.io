@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт 1.0.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== МЕНЮ (3 КНОПКИ) ===== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <button class="nav-btn active" data-tab="main">Главная</button>
+            <button class="nav-btn" data-tab="game">Игра</button>
+            <button class="nav-btn" data-tab="about">О сайте</button>
+        </div>
+    </nav>
+
+    <!-- ============================================ -->
+    <!-- ===== БЛОК 1: ГЛАВНАЯ ===== -->
+    <!-- ============================================ -->
+    <div class="block tab-content active" id="tab-main">
+        <h1>Всем салам!</h1>
+        <p>Этот сайт сделан в VS Code</p>
+        <p>И я его прокачаю!</p>
+        <img src="foto.jpg" alt="Моя фотка">
+        <h2>ОГО ТУТ ЕСТЬ ФОТО?</h2>
+        
+        <p><a href="https://rutube.ru/channel/67012799/" target="_blank">Мой рутуб канал</a></p>
+        <p><a href="https://max.ru/join/lXsmTFGHpHxoMcPsdVUo81c-JcOt9HVu8Jz4TFsTNv4" target="_blank">Мой мах канал</a></p>
+        
+        <div class="podpis">Сделано мной в VS Code</div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- ===== БЛОК 2: МИНИ ИГРА ===== -->
+    <!-- ============================================ -->
+    <div class="block tab-content" id="tab-game">
+        <h2>Кликер</h2>
+        
+        <div class="game-container">
+            <p id="click-count">Кликов: 0</p>
+            <p id="click-power">Сила: 1</p>
+            <p id="upgrade-count">Улучшений: 0</p>
+            
+            <div class="rank-container">
+                <p id="rank-display">Ранг: Новичок</p>
+                <div class="rank-progress">
+                    <div class="rank-progress-bar" id="rank-progress-bar"></div>
+                </div>
+                <p id="rank-next">До следующего ранга: 10</p>
+            </div>
+            
+            <button id="click-btn">Клик</button>
+            <br>
+            <button id="upgrade-btn">Улучшить (стоит: 10)</button>
+            <br>
+            <button id="reset-btn">Сбросить</button>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- ===== БЛОК 3: О САЙТЕ ===== -->
+    <!-- ============================================ -->
+    <div class="block tab-content" id="tab-about">
+        <h2>О сайте</h2>
+        
+        <div class="about-container">
+            <p><strong>Автор:</strong> 4elukah</p>
+            <p><strong>Версия:</strong> 1.0.0</p>
+            
+            <div class="about-divider"></div>
+            
+            <div class="about-socials">
+                <p><strong>Я есть в:</strong></p>
+                <p>ВК | Рутуб | Дискорд | Мах</p>
+                <p style="font-size: 14px; color: #888;">(в вайбере не сижу, в ватцапе тоже, телега не грузит)</p>
+            </div>
+            
+            <div class="about-divider"></div>
+            
+            <p>👋 Всем до скорого!</p>
+            <p style="font-size: 14px; color: #888;">До обновления 1.0.1</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
